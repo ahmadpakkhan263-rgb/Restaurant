@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and navigation -->
+    <header>
+        <a class="logo" href="#home">Food <span>Restaurant</span></a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="small-title">FRESH FOOD • GOOD MOOD</p>
+            <h1>Good food brings people together.</h1>
+            <p>Enjoy fresh meals, friendly service and the simple pleasure of good food.</p>
+            <a class="button" href="#services">View Our Menu</a>
+        </div>
+        <div class="hero-photo">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Fresh food served at a table">
+            
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="section about" id="about">
+        <div>
+            <p class="small-title">ABOUT US</p>
+            <h2>A place for good food</h2>
+            <p>Food Restaurant is a friendly place to enjoy tasty meals with family and friends. We prepare our food with care and use fresh ingredients.</p>
+            <p>Our goal is simple: serve delicious food and make every visit a pleasant one.</p>
+            <ul>
+                <li>Fresh ingredients</li>
+                <li>Friendly service</li>
+                <li>A comfortable place to eat</li>
+            </ul>
+        </div>
+        <div class="about-note">
+            <h3>Made with care</h3>
+            <p>Fresh ingredients, a welcoming place and food everyone can enjoy.</p>
+        </div>
+    </section>
+
+    <!-- Menu section -->
+    <section class="section menu" id="services">
+        <p class="small-title">OUR MENU</p>
+        <h2>Popular dishes</h2>
+        <p class="section-intro">A few customer favourites from our kitchen.</p>
+        <div class="food-list">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85" alt="Cheese burger">
+                <div class="food-info"><h3>Classic Burger</h3><p>Juicy burger with fresh salad and cheese.</p><strong>300AFN</strong></div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85" alt="Fresh pizza">
+                <div class="food-info"><h3>Cheese Pizza</h3><p>Warm pizza with cheese and fresh toppings.</p><strong>400AFN</strong></div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85" alt="Pasta dish">
+                <div class="food-info"><h3>Creamy Pasta</h3><p>Soft pasta served with a creamy sauce.</p><strong>550AFN</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery section -->
+    <section class="section gallery" id="gallery">
+        <p class="small-title">FOOD GALLERY</p>
+        <h2>A taste of our kitchen</h2>
+        <div class="gallery-list">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=85" alt="Fresh salad bowl">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85" alt="Fresh meal on a table">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=85" alt="Healthy food bowl">
+        </div>
+    </section>
+
+    <!-- Opening hours table -->
+    <section class="section hours">
+        <p class="small-title">WHEN TO VISIT</p>
+        <h2>Opening hours</h2>
+        <table>
+            <tr><th>Day</th><th>Opening time</th></tr>
+            <tr><td>Monday – Friday</td><td>10:00 AM – 10:00 PM</td></tr>
+            <tr><td>Saturday</td><td>11:00 AM – 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>12:00 PM – 9:00 PM</td></tr>
+        </table>
+    </section>
+
+    <!-- Contact form -->
+    <section class="section contact" id="contact">
+        <div>
+            <p class="small-title">GET IN TOUCH</p>
+            <h2>Contact us</h2>
+            <p>Have a question or want to visit us? Send us a message.</p>
+            <p><strong>Phone:</strong> 0700 000 000</p>
+            <p><strong>Email:</strong> foodrestaurant@example.com</p>
+        </div>
+        <form>
+            <label for="name">Your name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+             <label for="name">Your Phonne</label>
+            <input type="number" id="phone" placeholder="Enter your Number">
+            <label for="email">Your email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <label for="message">Your message</label>
+            <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+            <button type="submit">Send Message</button>
+            <input type="reset">
+        </form>
+    </section>
+
+    <footer>
+        <p><strong>Food Restaurant</strong></p>
+        <p>Good food, good times.</p>
+        <p>© 2026 Food Restaurant</p>
+    </footer>
+
+</body>
+</html>
